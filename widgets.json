@@ -4,5 +4,7 @@
 	{ "id": "habits", "repo": "chainlist/edgestation-habits" },
 	{ "id": "game-news", "repo": "chainlist/edgestation-game-news" },
 	{ "id": "stock-monitor", "repo": "chainlist/edgestation-stock-monitor" },
-	{ "id": "rss-reader", "repo": "chainlist/edgestation-rss-reader" }
+	{ "id": "rss-reader", "repo": "chainlist/edgestation-rss-reader" },
+	{ "id": "performance-vram", "repo": "ACurry-Git/edgestation-performance-vram" },
+	{ "id": "ical-calendar", "repo": "ACurry-Git/edgestation-calendar" }
 ]
