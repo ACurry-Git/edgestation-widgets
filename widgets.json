@@ -5,5 +5,6 @@
 	{ "id": "game-news", "repo": "chainlist/edgestation-game-news" },
 	{ "id": "stock-monitor", "repo": "chainlist/edgestation-stock-monitor" },
 	{ "id": "rss-reader", "repo": "chainlist/edgestation-rss-reader" },
-	{ "id": "performance-vram", "repo": "ACurry-Git/edgestation-performance-vram" }
+	{ "id": "performance-vram", "repo": "ACurry-Git/edgestation-performance-vram" },
+	{ "id": "clock-enhanced", "repo": "ACurry-Git/edgestation-clock-enhanced" }
 ]
